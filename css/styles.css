@@ -1,3 +1,42 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --space-xs: 0.25em;
+    --space-sm: 0.5em;
+    --space-md: 1em;
+    --space-lg: 1.5em;
+    --space-xl: 2em;
+}
+
+body {
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+}
+
+header {
+    max-width: 100%;
+    background-color: #d4d4d4;
+    border-bottom: 2px solid black;
+    margin: 0px auto 0px auto;
+    padding: 10px;
+}
+
 h1 {
-    color: darkblue;
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+    margin: var(--space-md) auto var(--space-md) auto;
+    
+}
+
+.headerNav {
+    width: 1400;
+    max-width: 1400;
+    border: 1px dotted red;
+    margin: var(--space-sm) auto var(--space-sm) auto;
 }
