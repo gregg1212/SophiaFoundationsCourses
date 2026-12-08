@@ -67,12 +67,25 @@ article {
 }
 
 p {
-    margin: 1em auto;
+    margin: 1em 0.5em;
     text-align: center;
+
 }
 
-form {
+fieldset {
+    max-width: 700px;
+    margin: 20px auto;
+}
 
+.form-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    margin: 10px auto 10px 10px;
+}
+
+.required:invalid:not(:placeholder-shown) {
+    border-color: #dc3545;
 }
 
 figcaption {
@@ -91,4 +104,10 @@ figcaption {
     display: block;
     max-width: 1400px;
     margin: 0 auto;
+}
+
+@media (max-width: 768px){
+    .container {
+        flex-direction: column;
+    }
 }
