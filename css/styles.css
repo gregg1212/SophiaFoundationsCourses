@@ -12,6 +12,10 @@
     --space-xl: 2em;
 }
 
+html {
+    font-family: unkempt;
+}
+
 body {
     max-width: 100%;
     display: block;
@@ -104,6 +108,10 @@ figcaption {
     display: block;
     max-width: 1400px;
     margin: 0 auto;
+}
+
+.submitcontainer {
+    text-align: center;
 }
 
 @media (max-width: 768px){
